@@ -118,7 +118,7 @@ export default function App() {
     <div className="page">
       <header className="hero">
         <span className="pill">테스트 샌드박스</span>
-        <h1>배포 전 빠른 테스트!</h1>
+        <h1>배포 전 빠른 테스트!!</h1>
         <p>간단한 시나리오 입력 후 버튼만 누르면 즉석에서 결과를 확인할 수 있는 미니 대시보드입니다.</p>
       </header>
 
